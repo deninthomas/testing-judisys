@@ -1,0 +1,4 @@
+SAMPLE LAND SURVEY RECORD
+Plot 114/2. Frontage 18.4 m. Depth 31.0 m.
+Boundary stones recorded at all four corners.
+Placeholder document for testing.

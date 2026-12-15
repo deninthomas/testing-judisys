@@ -1,0 +1,819 @@
+{
+  "admin": {
+    "username": "admin",
+    "password": "pbkdf2:6fd33f9e1c6f95b5d90f4c3a:7b9f6050702144c26afa602799c75791bf599b645b8dbfb5130159db94baa37f"
+  },
+  "petitioners": [
+    {
+      "id": "P101",
+      "name": "Anjali Nair",
+      "email": "anjali.nair@example.com",
+      "password": "pbkdf2:6e166e9540eaeb53a4f45253:c2aed36862395722654d94d732cca4cb434f2f0e4175eb337d9d446f903e36f3",
+      "phone": "9847012345",
+      "address": "14 Temple Road, Thrissur",
+      "pin": "680001",
+      "aadhaar": "482913057264",
+      "photo": "/images/person-1.svg",
+      "dob": "1990-04-18",
+      "gender": "Female",
+      "status": "Approved"
+    },
+    {
+      "id": "P102",
+      "name": "Rahul Menon",
+      "email": "rahul.menon@example.com",
+      "password": "pbkdf2:2aeebaa7a4937f55d5d131e8:8cdf6b1f20601e908e2618cd422f54157c10e7bc14e619c8fb507580eea9ef5a",
+      "phone": "9847098765",
+      "address": "Flat 3B, Marine Drive, Kochi",
+      "pin": "682031",
+      "aadhaar": "593824168375",
+      "photo": "",
+      "dob": "1985-09-02",
+      "gender": "Male",
+      "status": "Approved"
+    },
+    {
+      "id": "P103",
+      "name": "Fathima Beevi",
+      "email": "fathima.b@example.com",
+      "password": "pbkdf2:6b8117d5b7c365dac98968d5:3b65ccfe59c13f2c4ed397bc66a26912aa091db14fce650cbc2d88b5d6464d20",
+      "phone": "9745112233",
+      "address": "Beach Road, Kozhikode",
+      "pin": "673032",
+      "aadhaar": "604935279486",
+      "photo": "",
+      "dob": "1978-01-25",
+      "gender": "Female",
+      "status": "Approved"
+    },
+    {
+      "id": "P104",
+      "name": "Joseph Kurian",
+      "email": "joseph.kurian@example.com",
+      "password": "pbkdf2:903d45eb599de2a3ce0e113f:245ff176b9a8064eabbf68287cb28a78d15f7cbe58002a891013e393a4680fcc",
+      "phone": "9961445566",
+      "address": "Hill View, Kottayam",
+      "pin": "686001",
+      "aadhaar": "715046380597",
+      "photo": "",
+      "dob": "1969-11-11",
+      "gender": "Male",
+      "status": "Approved"
+    },
+    {
+      "id": "P105",
+      "name": "Rahul Menon",
+      "email": "rahulmenon.tvm@example.com",
+      "password": "pbkdf2:d4f40b38d91f56fe73484194:a371c5e6e630856ffde340d679b2991f57fb74a3a6deb2ecef5faac2b2e3976c",
+      "phone": "9895667788",
+      "address": "22 Palace Road, Thiruvananthapuram",
+      "pin": "695001",
+      "aadhaar": "826157491608",
+      "photo": "",
+      "dob": "1993-06-30",
+      "gender": "Male",
+      "status": "Approved"
+    },
+    {
+      "id": "P106",
+      "name": "Deepa Varma",
+      "email": "deepa.varma@example.com",
+      "password": "pbkdf2:395be390862d67e8560778a0:48d214528ccd89ae157f17295b829d3429b6fd56c121f165884e52d44555bffd",
+      "phone": "9446223344",
+      "address": "Old Bazaar, Palakkad",
+      "pin": "678001",
+      "aadhaar": "937268502719",
+      "photo": "",
+      "dob": "1988-03-14",
+      "gender": "Female",
+      "status": "Approved"
+    },
+    {
+      "id": "P107",
+      "name": "Suresh Pillai",
+      "email": "suresh.pillai@example.com",
+      "password": "pbkdf2:2563e13db42c2b10445319b8:afbd89584ca9bb70aa666e9a4532b8f4e39f1f9148a58c30ab76fb976cc50d80",
+      "phone": "9388556677",
+      "address": "Lake View, Kollam",
+      "pin": "691001",
+      "aadhaar": "248379613820",
+      "photo": "",
+      "dob": "1974-12-05",
+      "gender": "Male",
+      "status": "Approved"
+    },
+    {
+      "id": "P108",
+      "name": "Meera Das",
+      "email": "meera.das@example.com",
+      "password": "pbkdf2:df5908a163ef4403c9b05023:8b6814c6f72ae033e7d7fe2e8d90099ef7864254577998ad7ccc918cd175da03",
+      "phone": "9562334455",
+      "address": "MG Road, Ernakulam",
+      "pin": "682016",
+      "aadhaar": "359480724931",
+      "photo": "",
+      "dob": "",
+      "gender": "",
+      "status": "Pending"
+    },
+    {
+      "id": "P109",
+      "name": "Vishnu Prasad",
+      "email": "vishnu.prasad@example.com",
+      "password": "pbkdf2:232874b90f2bbd75ee8825bc:7fc0e2dd74f7f26e552f582c8500ddfb18247c83baf3d0be3ae4c0fe72044c50",
+      "phone": "9207889900",
+      "address": "Fort Area, Kannur",
+      "pin": "670001",
+      "aadhaar": "460591835042",
+      "photo": "",
+      "dob": "",
+      "gender": "",
+      "status": "Pending"
+    },
+    {
+      "id": "P110",
+      "name": "Lakshmi Iyer",
+      "email": "lakshmi.iyer@example.com",
+      "password": "pbkdf2:b65e12f23e9b4a7b0bedff33:130f9fe186b121885194e34568b9e303df5c365fb03bba7eecb0e6a017e4e4e4",
+      "phone": "9539001122",
+      "address": "Station Road, Alappuzha",
+      "pin": "688001",
+      "aadhaar": "571602946153",
+      "photo": "",
+      "dob": "",
+      "gender": "",
+      "status": "Pending"
+    }
+  ],
+  "advocates": [
+    {
+      "id": "A201",
+      "name": "Arun Krishnan",
+      "email": "arun.krishnan@example.com",
+      "password": "pbkdf2:69fb426417666228a45c21a4:acad8b12707af1f4588c26787f0abd53d74e749a8a4d385eb86eca5f917728e9",
+      "dob": "1980-07-21",
+      "phone": "9847222111",
+      "license": "LIC/KL/2004/1182",
+      "barNumber": "118204",
+      "practice": "Civil",
+      "experience": 22,
+      "photo": "/images/person-2.svg"
+    },
+    {
+      "id": "A202",
+      "name": "Nisha Thomas",
+      "email": "nisha.thomas@example.com",
+      "password": "pbkdf2:62cfeae8c1317f664dbf0dfe:43071cc5c54cf9cec478a24e16437eab4a969544b8c2c73dfbaef6c251985b81",
+      "dob": "1989-02-10",
+      "phone": "9847333222",
+      "license": "LIC/KL/2014/2075",
+      "barNumber": "207514",
+      "practice": "Family",
+      "experience": 12,
+      "photo": "/images/person-3.svg"
+    },
+    {
+      "id": "A203",
+      "name": "Imran Sheikh",
+      "email": "imran.sheikh@example.com",
+      "password": "pbkdf2:93f0556eafa843479df60f35:c151f7022d54f58fb501b549bcdd9756fc4f1a15e9322661b31fd3bfa11974c6",
+      "dob": "1991-05-16",
+      "phone": "9847444333",
+      "license": "LIC/KL/2017/3391",
+      "barNumber": "339117",
+      "practice": "Criminal",
+      "experience": 9,
+      "photo": "/images/person-4.svg"
+    },
+    {
+      "id": "A204",
+      "name": "Kavya Raman",
+      "email": "kavya.raman@example.com",
+      "password": "pbkdf2:504d65db0954a251b865b733:2e22e484a49763db3b4ba6e2d2f727989dc7742bd03fee03da241958568018a8",
+      "dob": "1996-08-08",
+      "phone": "9847555444",
+      "license": "LIC/KL/2022/4410",
+      "barNumber": "441022",
+      "practice": "Civil",
+      "experience": 4,
+      "photo": "/images/person-5.svg"
+    },
+    {
+      "id": "A205",
+      "name": "George Mathew",
+      "email": "george.mathew@example.com",
+      "password": "pbkdf2:29558eae0eb5f19dc8953902:4e37f5cd5c04a11fe262e5cd6c53bd3dfbdc382cf638c4c8300f6a989c5b4d51",
+      "dob": "1984-10-27",
+      "phone": "9847666555",
+      "license": "LIC/KL/2011/1650",
+      "barNumber": "165011",
+      "practice": "Criminal",
+      "experience": 15,
+      "photo": "/images/person-6.svg"
+    },
+    {
+      "id": "A206",
+      "name": "Sreelatha Babu",
+      "email": "sreelatha.babu@example.com",
+      "password": "pbkdf2:1a1944e5fb2069a5764ab9e2:dfab62d15f7808d1b3a26f922a174e661b79627edac13dc2e4d3a46d61093e6c",
+      "dob": "1993-01-19",
+      "phone": "9847777666",
+      "license": "LIC/KL/2019/3902",
+      "barNumber": "390219",
+      "practice": "Family",
+      "experience": 7,
+      "photo": "/images/person-1.svg"
+    }
+  ],
+  "courts": [
+    {
+      "id": "C301",
+      "name": "District Court, Ernakulam",
+      "type": "District",
+      "jurisdiction": "Ernakulam District",
+      "address": "Banerji Road, Kochi, 682018",
+      "phone": "9847100200",
+      "email": "ernakulam.court@example.com",
+      "password": "pbkdf2:3a98a95084df3528f802475e:26ca4cc48102222c7043fb6f2365683408fa5df7b036fa64d035afdd1a586fcf",
+      "opens": "10:00",
+      "closes": "17:00",
+      "established": "1956-11-01"
+    },
+    {
+      "id": "C302",
+      "name": "Family Court, Thrissur",
+      "type": "Family",
+      "jurisdiction": "Thrissur District",
+      "address": "Ayyanthole, Thrissur, 680003",
+      "phone": "9847100300",
+      "email": "thrissur.court@example.com",
+      "password": "pbkdf2:e7f1bb103618ad089fa77024:12f19c90e2c2d6c246b5e456fba3458fb9853b11d511971561eb8d4f2aa306df",
+      "opens": "10:00",
+      "closes": "16:30",
+      "established": "1992-06-15"
+    }
+  ],
+  "judges": [
+    {
+      "id": "J401",
+      "courtId": "C301",
+      "name": "Radhika Warrier",
+      "email": "radhika.warrier@example.com",
+      "password": "pbkdf2:5773e60ee10680d9df16e146:294e6520e90f825f7a1e95a7eea0bab9641e40acae1045635bb8beb8fa64147e",
+      "phone": "9847500100",
+      "dob": "1966-03-12",
+      "gender": "Female",
+      "address": "Judges Enclave, Kochi",
+      "type": "District",
+      "specialisation": "Civil",
+      "experience": "24 years",
+      "photo": "/images/person-3.svg",
+      "active": true
+    },
+    {
+      "id": "J402",
+      "courtId": "C301",
+      "name": "Thomas Chacko",
+      "email": "thomas.chacko@example.com",
+      "password": "pbkdf2:2cb802c4bc6aec393db66e86:8cbcda77d9ccc2b5e058c1938c0c042fe94677e68f1cdb6e063c28ee436a4404",
+      "phone": "9847500200",
+      "dob": "1962-09-29",
+      "gender": "Male",
+      "address": "Panampilly Nagar, Kochi",
+      "type": "Magistrate",
+      "specialisation": "Criminal",
+      "experience": "28 years",
+      "photo": "/images/person-6.svg",
+      "active": true
+    },
+    {
+      "id": "J403",
+      "courtId": "C301",
+      "name": "Harikumar Nambiar",
+      "email": "harikumar.n@example.com",
+      "password": "pbkdf2:404f97bec94defe072cfa2d6:694dfc9cdb51f9e0b01ce2244730feb9e7683ad571b0038cd781b16a75a6a223",
+      "phone": "9847500300",
+      "dob": "1960-05-04",
+      "gender": "Male",
+      "address": "Kaloor, Kochi",
+      "type": "High court",
+      "specialisation": "Civil",
+      "experience": "31 years",
+      "photo": "/images/person-2.svg",
+      "active": false
+    },
+    {
+      "id": "J404",
+      "courtId": "C302",
+      "name": "Shobha Panicker",
+      "email": "shobha.panicker@example.com",
+      "password": "pbkdf2:db62965b57f303c5d9dc3c1e:b4fd909db7ceaff32622c9e2274177b3e25b335b2dacce938e4cb18df60b4d59",
+      "phone": "9847500400",
+      "dob": "1970-12-20",
+      "gender": "Female",
+      "address": "Ayyanthole, Thrissur",
+      "type": "District",
+      "specialisation": "Family",
+      "experience": "19 years",
+      "photo": "/images/person-5.svg",
+      "active": true
+    }
+  ],
+  "cases": [
+    {
+      "id": "1001",
+      "petitionerId": "P101",
+      "advocateId": "A201",
+      "courtId": "C301",
+      "judgeId": "J401",
+      "name": "Anjali Nair",
+      "dob": "1990-04-18",
+      "gender": "Female",
+      "address": "14 Temple Road, Thrissur",
+      "phone": "9847012345",
+      "email": "anjali.nair@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Boundary wall dispute with neighbour",
+      "type": "Civil",
+      "description": "The neighbouring owner rebuilt the shared boundary wall about two feet inside the petitioner's plot. The petitioner asks for the wall to be moved back to the surveyed line.",
+      "filingDate": "@D-96",
+      "request": "Accepted",
+      "status": "In progress",
+      "evidence": [
+        {
+          "id": "E1",
+          "title": "Land survey record",
+          "type": "Document",
+          "category": "Primary evidence",
+          "createdOn": "@D-110",
+          "submittedOn": "@D-96",
+          "file": {
+            "name": "land-survey.txt",
+            "size": 318,
+            "data": "/samples/land-survey.txt"
+          }
+        },
+        {
+          "id": "E2",
+          "title": "Sketch of the boundary wall",
+          "type": "Photo",
+          "category": "Primary evidence",
+          "createdOn": "@D-100",
+          "submittedOn": "@D-94",
+          "file": {
+            "name": "boundary-sketch.svg",
+            "size": 980,
+            "data": "/samples/boundary-sketch.svg"
+          }
+        },
+        {
+          "id": "E3",
+          "title": "Recorded call with contractor",
+          "type": "Audio",
+          "category": "Digital evidence",
+          "createdOn": "@D-98",
+          "submittedOn": "@D-90",
+          "file": {
+            "name": "call-transcript.txt",
+            "size": 301,
+            "data": "/samples/call-transcript.txt"
+          }
+        }
+      ],
+      "hearings": [
+        {
+          "id": "H11",
+          "date": "@D-86",
+          "endDate": "@D-86",
+          "time": "11:30",
+          "room": "Court room 2",
+          "location": "District Court, Ernakulam"
+        },
+        {
+          "id": "H12",
+          "date": "@D-75",
+          "endDate": "@D-75",
+          "time": "10:00",
+          "room": "Court room 2",
+          "location": "District Court, Ernakulam"
+        },
+        {
+          "id": "H1",
+          "date": "@D-64",
+          "endDate": "@D-64",
+          "time": "10:30",
+          "room": "Court room 2",
+          "location": "District Court, Ernakulam"
+        },
+        {
+          "id": "H2",
+          "date": "@D-41",
+          "endDate": "@D-41",
+          "time": "11:00",
+          "room": "Court room 2",
+          "location": "District Court, Ernakulam"
+        },
+        {
+          "id": "H3",
+          "date": "@D-13",
+          "endDate": "@D-13",
+          "time": "14:15",
+          "room": "Court room 2",
+          "location": "District Court, Ernakulam"
+        },
+        {
+          "id": "H4",
+          "date": "@D+0",
+          "endDate": "@D+0",
+          "time": "12:15",
+          "room": "Court room 2",
+          "location": "District Court, Ernakulam"
+        },
+        {
+          "id": "H5",
+          "date": "@D+19",
+          "endDate": "@D+19",
+          "time": "10:30",
+          "room": "Court room 2",
+          "location": "District Court, Ernakulam"
+        }
+      ],
+      "orders": [
+        {
+          "id": "O1",
+          "date": "@D-41",
+          "text": "Both parties to submit certified survey plans before the next hearing."
+        },
+        {
+          "id": "O2",
+          "date": "@D-13",
+          "text": "No further construction on the disputed wall until the case is decided."
+        }
+      ]
+    },
+    {
+      "id": "1002",
+      "petitionerId": "P102",
+      "advocateId": "A203",
+      "courtId": "C301",
+      "judgeId": "J402",
+      "name": "Rahul Menon",
+      "dob": "1985-09-02",
+      "gender": "Male",
+      "address": "Flat 3B, Marine Drive, Kochi",
+      "phone": "9847098765",
+      "email": "rahul.menon@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Theft of vehicle from apartment parking",
+      "type": "Criminal",
+      "description": "A motorcycle was taken from the apartment parking area at night. CCTV footage has been handed to the police.",
+      "filingDate": "@D-72",
+      "request": "Accepted",
+      "status": "In progress",
+      "evidence": [
+        {
+          "id": "E4",
+          "title": "Police complaint copy",
+          "type": "Document",
+          "category": "Primary evidence",
+          "createdOn": "@D-75",
+          "submittedOn": "@D-72",
+          "file": {
+            "name": "complaint-copy.txt",
+            "size": 260,
+            "data": "/samples/complaint-copy.txt"
+          }
+        }
+      ],
+      "hearings": [
+        {
+          "id": "H6",
+          "date": "@D-30",
+          "endDate": "@D-30",
+          "time": "11:30",
+          "room": "Court room 4",
+          "location": "District Court, Ernakulam"
+        },
+        {
+          "id": "H7",
+          "date": "@D+6",
+          "endDate": "@D+6",
+          "time": "15:00",
+          "room": "Court room 4",
+          "location": "District Court, Ernakulam"
+        }
+      ],
+      "orders": []
+    },
+    {
+      "id": "1003",
+      "petitionerId": "P103",
+      "advocateId": "A202",
+      "courtId": "C302",
+      "judgeId": "J404",
+      "name": "Fathima Beevi",
+      "dob": "1978-01-25",
+      "gender": "Female",
+      "address": "Beach Road, Kozhikode",
+      "phone": "9745112233",
+      "email": "fathima.b@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Petition for maintenance",
+      "type": "Family",
+      "description": "Petition for monthly maintenance for the petitioner and two children.",
+      "filingDate": "@D-150",
+      "request": "Accepted",
+      "status": "Closed",
+      "evidence": [],
+      "hearings": [
+        {
+          "id": "H8",
+          "date": "@D-120",
+          "endDate": "@D-120",
+          "time": "10:00",
+          "room": "Court room 1",
+          "location": "Family Court, Thrissur"
+        },
+        {
+          "id": "H9",
+          "date": "@D-58",
+          "endDate": "@D-58",
+          "time": "12:30",
+          "room": "Court room 1",
+          "location": "Family Court, Thrissur"
+        }
+      ],
+      "orders": [
+        {
+          "id": "O3",
+          "date": "@D-58",
+          "text": "Monthly maintenance granted. Case closed."
+        }
+      ]
+    },
+    {
+      "id": "1004",
+      "petitionerId": "P104",
+      "advocateId": "A201",
+      "courtId": "",
+      "judgeId": "",
+      "name": "Joseph Kurian",
+      "dob": "1969-11-11",
+      "gender": "Male",
+      "address": "Hill View, Kottayam",
+      "phone": "9961445566",
+      "email": "joseph.kurian@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Recovery of rental deposit",
+      "type": "Civil",
+      "description": "The landlord has not returned the security deposit four months after the house was vacated.",
+      "filingDate": "@D-21",
+      "request": "Accepted",
+      "status": "Open",
+      "evidence": [],
+      "hearings": [],
+      "orders": []
+    },
+    {
+      "id": "1005",
+      "petitionerId": "P101",
+      "advocateId": "A206",
+      "courtId": "",
+      "judgeId": "",
+      "name": "Anjali Nair",
+      "dob": "1990-04-18",
+      "gender": "Female",
+      "address": "14 Temple Road, Thrissur",
+      "phone": "9847012345",
+      "email": "anjali.nair@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Guardianship of minor niece",
+      "type": "Family",
+      "description": "Petition to be appointed guardian of a minor niece after the death of her parents.",
+      "filingDate": "@D-5",
+      "request": "Pending",
+      "status": "Open",
+      "evidence": [],
+      "hearings": [],
+      "orders": []
+    },
+    {
+      "id": "1006",
+      "petitionerId": "P105",
+      "advocateId": "A204",
+      "courtId": "C301",
+      "judgeId": "J401",
+      "name": "Rahul Menon",
+      "dob": "1993-06-30",
+      "gender": "Male",
+      "address": "22 Palace Road, Thiruvananthapuram",
+      "phone": "9895667788",
+      "email": "rahulmenon.tvm@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Breach of sale agreement",
+      "type": "Civil",
+      "description": "The seller accepted an advance and then sold the property to another buyer.",
+      "filingDate": "@D-48",
+      "request": "Accepted",
+      "status": "Open",
+      "evidence": [],
+      "hearings": [
+        {
+          "id": "H10",
+          "date": "@D+9",
+          "endDate": "@D+9",
+          "time": "11:00",
+          "room": "Court room 1",
+          "location": "District Court, Ernakulam"
+        }
+      ],
+      "orders": []
+    },
+    {
+      "id": "1007",
+      "petitionerId": "P106",
+      "advocateId": "A202",
+      "courtId": "",
+      "judgeId": "",
+      "name": "Deepa Varma",
+      "dob": "1988-03-14",
+      "gender": "Female",
+      "address": "Old Bazaar, Palakkad",
+      "phone": "9446223344",
+      "email": "deepa.varma@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Mutual consent divorce",
+      "type": "Family",
+      "description": "Joint petition for divorce by mutual consent.",
+      "filingDate": "@D-12",
+      "request": "Accepted",
+      "status": "Open",
+      "evidence": [],
+      "hearings": [],
+      "orders": []
+    },
+    {
+      "id": "1008",
+      "petitionerId": "P107",
+      "advocateId": "A205",
+      "courtId": "",
+      "judgeId": "",
+      "name": "Suresh Pillai",
+      "dob": "1974-12-05",
+      "gender": "Male",
+      "address": "Lake View, Kollam",
+      "phone": "9388556677",
+      "email": "suresh.pillai@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Cheque dishonour complaint",
+      "type": "Criminal",
+      "description": "A cheque for goods supplied was returned unpaid by the bank.",
+      "filingDate": "@D-17",
+      "request": "Rejected",
+      "status": "Open",
+      "evidence": [],
+      "hearings": [],
+      "orders": []
+    },
+    {
+      "id": "1009",
+      "petitionerId": "P102",
+      "advocateId": "A201",
+      "courtId": "",
+      "judgeId": "",
+      "name": "Rahul Menon",
+      "dob": "1985-09-02",
+      "gender": "Male",
+      "address": "Flat 3B, Marine Drive, Kochi",
+      "phone": "9847098765",
+      "email": "rahul.menon@example.com",
+      "identification": {
+        "name": "national-id.txt",
+        "size": 212,
+        "data": "/samples/national-id.txt"
+      },
+      "title": "Water connection refused by builder",
+      "type": "Civil",
+      "description": "The builder has refused to provide the promised water connection to the flat.",
+      "filingDate": "@D-3",
+      "request": "Pending",
+      "status": "Open",
+      "evidence": [],
+      "hearings": [],
+      "orders": []
+    }
+  ],
+  "messages": [
+    {
+      "id": "M1",
+      "caseId": "1001",
+      "from": "petitioner",
+      "text": "Good morning. Should I bring the original survey plan to the hearing?",
+      "at": "@D-2T09:14:00"
+    },
+    {
+      "id": "M2",
+      "caseId": "1001",
+      "from": "advocate",
+      "text": "Yes, bring the original and two photocopies. Please reach the court thirty minutes early.",
+      "at": "@D-2T09:40:00"
+    },
+    {
+      "id": "M3",
+      "caseId": "1002",
+      "from": "advocate",
+      "text": "The police have confirmed they will submit the CCTV footage.",
+      "at": "@D-4T16:05:00"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "N1",
+      "to": "petitioner:P101",
+      "key": "accepted-1001",
+      "text": "Arun Krishnan accepted your case \"Boundary wall dispute with neighbour\".",
+      "at": "@D-95T11:00:00",
+      "read": true
+    },
+    {
+      "id": "N2",
+      "to": "petitioner:P101",
+      "key": "hearing-1001-H5",
+      "text": "A new hearing has been scheduled for \"Boundary wall dispute with neighbour\".",
+      "at": "@D-13T15:10:00",
+      "read": false
+    },
+    {
+      "id": "N3",
+      "to": "petitioner:P107",
+      "key": "rejected-1008",
+      "text": "George Mathew rejected your case \"Cheque dishonour complaint\". You can request another advocate.",
+      "at": "@D-15T10:20:00",
+      "read": false
+    },
+    {
+      "id": "N4",
+      "to": "advocate:A201",
+      "key": "request-1009",
+      "text": "Rahul Menon sent you a case request: \"Water connection refused by builder\".",
+      "at": "@D-3T12:30:00",
+      "read": false
+    },
+    {
+      "id": "N5",
+      "to": "advocate:A206",
+      "key": "request-1005",
+      "text": "Anjali Nair sent you a case request: \"Guardianship of minor niece\".",
+      "at": "@D-5T17:45:00",
+      "read": false
+    }
+  ],
+  "feedback": [
+    {
+      "id": "F1",
+      "petitionerId": "P103",
+      "caseId": "1003",
+      "text": "The process was clear and I could follow every hearing date online.",
+      "at": "@D-50T10:00:00"
+    },
+    {
+      "id": "F2",
+      "petitionerId": "P102",
+      "caseId": "1002",
+      "text": "Please send hearing reminders a day earlier.",
+      "at": "@D-20T18:30:00"
+    }
+  ]
+}
